@@ -1,0 +1,558 @@
+[gd_scene load_steps=55 format=2]
+
+[ext_resource path="res://scenes/juego.gd" type="Script" id=1]
+[ext_resource path="res://img/juego/fondos/fondo1.png" type="Texture" id=2]
+[ext_resource path="res://img/juego/puertaESchica.png" type="Texture" id=3]
+[ext_resource path="res://img/juego/detenerOff.png" type="Texture" id=4]
+[ext_resource path="res://img/juego/detenerOn.png" type="Texture" id=5]
+[ext_resource path="res://img/juego/puertaES.png" type="Texture" id=6]
+[ext_resource path="res://font/Comfortaa-Bold.ttf" type="DynamicFontData" id=7]
+[ext_resource path="res://img/juego/pergaminoOff.png" type="Texture" id=8]
+[ext_resource path="res://img/juego/pergaminoOn.png" type="Texture" id=9]
+[ext_resource path="res://img/juego/fondoConfiguracion.png" type="Texture" id=10]
+[ext_resource path="res://img/juego/modos/normalOff.png" type="Texture" id=11]
+[ext_resource path="res://img/juego/modos/normalOn.png" type="Texture" id=12]
+[ext_resource path="res://img/juego/modos/infinitoOff.png" type="Texture" id=13]
+[ext_resource path="res://img/juego/modos/infinitoOn.png" type="Texture" id=14]
+[ext_resource path="res://img/juego/modos/facilOff.png" type="Texture" id=15]
+[ext_resource path="res://img/juego/modos/facilOn.png" type="Texture" id=16]
+[ext_resource path="res://img/juego/modos/medioOff.png" type="Texture" id=17]
+[ext_resource path="res://img/juego/modos/medioOn.png" type="Texture" id=18]
+[ext_resource path="res://img/juego/modos/dificilOff.png" type="Texture" id=19]
+[ext_resource path="res://img/juego/modos/dificilOn.png" type="Texture" id=20]
+[ext_resource path="res://img/juego/fondoPrincipal.jpg" type="Texture" id=21]
+[ext_resource path="res://img/juego/titulo.png" type="Texture" id=22]
+[ext_resource path="res://img/juego/playOff.png" type="Texture" id=23]
+[ext_resource path="res://img/juego/playOn.png" type="Texture" id=24]
+[ext_resource path="res://img/juego/exitOff.png" type="Texture" id=25]
+[ext_resource path="res://img/juego/exitOn.png" type="Texture" id=26]
+[ext_resource path="res://img/juego/hojaReporte.png" type="Texture" id=27]
+[ext_resource path="res://img/juego/ocultarOff.png" type="Texture" id=28]
+[ext_resource path="res://img/juego/ocultarOn.png" type="Texture" id=29]
+[ext_resource path="res://img/juego/pergamino.png" type="Texture" id=30]
+[ext_resource path="res://img/juego/guardarOff.png" type="Texture" id=31]
+[ext_resource path="res://img/juego/guardarOn.png" type="Texture" id=32]
+[ext_resource path="res://sound/musicaFondoJuego.ogg" type="AudioStream" id=33]
+[ext_resource path="res://sound/Crash.wav" type="AudioStream" id=34]
+[ext_resource path="res://sound/finalCampana.wav" type="AudioStream" id=35]
+[ext_resource path="res://sound/finalAlegre.wav" type="AudioStream" id=36]
+[ext_resource path="res://sound/finalTriste.wav" type="AudioStream" id=37]
+[ext_resource path="res://sound/click.wav" type="AudioStream" id=38]
+[ext_resource path="res://sound/bambu.wav" type="AudioStream" id=39]
+[ext_resource path="res://sound/zum.wav" type="AudioStream" id=40]
+[ext_resource path="res://sound/tong.wav" type="AudioStream" id=41]
+[ext_resource path="res://sound/chasquido.wav" type="AudioStream" id=42]
+
+[sub_resource type="DynamicFont" id=1]
+size = 80
+font_data = ExtResource( 7 )
+
+[sub_resource type="DynamicFont" id=2]
+size = 70
+font_data = ExtResource( 7 )
+
+[sub_resource type="DynamicFont" id=3]
+size = 50
+font_data = ExtResource( 7 )
+
+[sub_resource type="DynamicFont" id=4]
+size = 50
+font_data = ExtResource( 7 )
+
+[sub_resource type="DynamicFont" id=5]
+size = 60
+font_data = ExtResource( 7 )
+
+[sub_resource type="DynamicFont" id=6]
+size = 60
+font_data = ExtResource( 7 )
+
+[sub_resource type="DynamicFont" id=7]
+size = 70
+font_data = ExtResource( 7 )
+
+[sub_resource type="DynamicFont" id=8]
+size = 70
+font_data = ExtResource( 7 )
+
+[sub_resource type="DynamicFont" id=9]
+size = 70
+font_data = ExtResource( 7 )
+
+[sub_resource type="DynamicFont" id=10]
+size = 70
+font_data = ExtResource( 7 )
+
+[sub_resource type="DynamicFont" id=11]
+size = 70
+font_data = ExtResource( 7 )
+
+[sub_resource type="DynamicFont" id=12]
+size = 50
+font_data = ExtResource( 7 )
+
+[node name="juego" type="Node2D"]
+script = ExtResource( 1 )
+
+[node name="botonera" type="Sprite" parent="."]
+editor/display_folded = true
+visible = false
+
+[node name="fondo" type="TextureRect" parent="botonera"]
+margin_right = 1920.0
+margin_bottom = 1080.0
+texture = ExtResource( 2 )
+
+[node name="boton1" type="TextureButton" parent="botonera"]
+margin_left = 415.0
+margin_top = 15.0
+margin_right = 765.0
+margin_bottom = 365.0
+
+[node name="boton2" type="TextureButton" parent="botonera"]
+margin_left = 785.0
+margin_top = 15.0
+margin_right = 1135.0
+margin_bottom = 365.0
+
+[node name="boton3" type="TextureButton" parent="botonera"]
+margin_left = 1155.0
+margin_top = 15.0
+margin_right = 1505.0
+margin_bottom = 365.0
+
+[node name="boton4" type="TextureButton" parent="botonera"]
+margin_left = 230.0
+margin_top = 365.0
+margin_right = 580.0
+margin_bottom = 715.0
+
+[node name="boton5" type="TextureButton" parent="botonera"]
+margin_left = 600.0
+margin_top = 365.0
+margin_right = 950.0
+margin_bottom = 715.0
+
+[node name="boton6" type="TextureButton" parent="botonera"]
+margin_left = 970.0
+margin_top = 365.0
+margin_right = 1320.0
+margin_bottom = 715.0
+
+[node name="boton7" type="TextureButton" parent="botonera"]
+margin_left = 1340.0
+margin_top = 365.0
+margin_right = 1690.0
+margin_bottom = 715.0
+
+[node name="boton8" type="TextureButton" parent="botonera"]
+margin_left = 415.0
+margin_top = 715.0
+margin_right = 765.0
+margin_bottom = 1065.0
+
+[node name="boton9" type="TextureButton" parent="botonera"]
+margin_left = 785.0
+margin_top = 715.0
+margin_right = 1135.0
+margin_bottom = 1065.0
+
+[node name="boton10" type="TextureButton" parent="botonera"]
+margin_left = 1155.0
+margin_top = 715.0
+margin_right = 1505.0
+margin_bottom = 1065.0
+
+[node name="spriteStop" type="Sprite" parent="botonera"]
+position = Vector2( 1848.48, 99.9552 )
+texture = ExtResource( 3 )
+
+[node name="stop" type="TextureButton" parent="botonera/spriteStop"]
+margin_left = -25.3479
+margin_top = -25.7861
+margin_right = 24.6521
+margin_bottom = 24.2139
+texture_normal = ExtResource( 4 )
+texture_hover = ExtResource( 5 )
+
+[node name="spriteCont" type="Sprite" parent="botonera"]
+editor/display_folded = true
+position = Vector2( 142.051, 906.2 )
+scale = Vector2( 0.5, 0.5 )
+texture = ExtResource( 6 )
+
+[node name="contador" type="Label" parent="botonera/spriteCont"]
+margin_left = -114.0
+margin_top = -93.0
+margin_right = 113.0
+margin_bottom = 87.0
+custom_fonts/font = SubResource( 1 )
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+align = 1
+valign = 1
+
+[node name="spriteTimer" type="Sprite" parent="botonera"]
+editor/display_folded = true
+position = Vector2( 1789.45, 930.514 )
+scale = Vector2( 0.5, 0.5 )
+texture = ExtResource( 6 )
+
+[node name="temporizador" type="Label" parent="botonera/spriteTimer"]
+margin_left = -117.0
+margin_top = -97.0
+margin_right = 117.0
+margin_bottom = 104.0
+custom_fonts/font = SubResource( 2 )
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+align = 1
+valign = 1
+
+[node name="spriteTabla" type="Sprite" parent="botonera"]
+
+[node name="verTabla" type="TextureButton" parent="botonera/spriteTabla"]
+margin_left = 50.2275
+margin_top = 57.8518
+margin_right = 280.227
+margin_bottom = 287.852
+texture_normal = ExtResource( 8 )
+texture_hover = ExtResource( 9 )
+
+[node name="puntoMax" type="Label" parent="botonera/spriteTabla"]
+margin_left = 99.5382
+margin_top = 113.0
+margin_right = 225.538
+margin_bottom = 233.0
+custom_fonts/font = SubResource( 3 )
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+align = 1
+valign = 1
+
+[node name="configuracion" type="Sprite" parent="."]
+editor/display_folded = true
+visible = false
+
+[node name="TextureRect" type="TextureRect" parent="configuracion"]
+margin_right = 40.0
+margin_bottom = 40.0
+texture = ExtResource( 10 )
+
+[node name="normal" type="TextureButton" parent="configuracion"]
+margin_left = 410.0
+margin_top = 55.0
+margin_right = 1510.0
+margin_bottom = 205.0
+texture_normal = ExtResource( 11 )
+texture_hover = ExtResource( 12 )
+
+[node name="infinito" type="TextureButton" parent="configuracion"]
+margin_left = 410.0
+margin_top = 260.0
+margin_right = 1510.0
+margin_bottom = 410.0
+texture_normal = ExtResource( 13 )
+texture_hover = ExtResource( 14 )
+
+[node name="desafio1" type="TextureButton" parent="configuracion"]
+margin_left = 410.0
+margin_top = 465.0
+margin_right = 1510.0
+margin_bottom = 615.0
+texture_normal = ExtResource( 15 )
+texture_hover = ExtResource( 16 )
+
+[node name="desafio2" type="TextureButton" parent="configuracion"]
+margin_left = 410.0
+margin_top = 670.0
+margin_right = 1510.0
+margin_bottom = 820.0
+texture_normal = ExtResource( 17 )
+texture_hover = ExtResource( 18 )
+
+[node name="desafio3" type="TextureButton" parent="configuracion"]
+margin_left = 410.0
+margin_top = 875.0
+margin_right = 1510.0
+margin_bottom = 1025.0
+texture_normal = ExtResource( 19 )
+texture_hover = ExtResource( 20 )
+
+[node name="panel" type="Sprite" parent="."]
+editor/display_folded = true
+
+[node name="fondoPrincipal" type="TextureRect" parent="panel"]
+margin_right = 40.0
+margin_bottom = 40.0
+texture = ExtResource( 21 )
+
+[node name="Sprite" type="Sprite" parent="panel"]
+position = Vector2( 963.471, 141.269 )
+texture = ExtResource( 22 )
+
+[node name="Label" type="Label" parent="panel"]
+margin_left = 792.359
+margin_top = 251.753
+margin_right = 1186.36
+margin_bottom = 331.753
+custom_fonts/font = SubResource( 4 )
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+text = "Alcatraz Island."
+
+[node name="botonPlay" type="TextureButton" parent="panel"]
+margin_left = 730.0
+margin_top = 750.0
+margin_right = 1080.0
+margin_bottom = 1100.0
+rect_scale = Vector2( 0.5, 0.5 )
+disabled = true
+texture_normal = ExtResource( 23 )
+texture_hover = ExtResource( 24 )
+
+[node name="botonSalir" type="TextureButton" parent="panel"]
+margin_left = 1020.0
+margin_top = 750.0
+margin_right = 1370.0
+margin_bottom = 1100.0
+rect_scale = Vector2( 0.5, 0.5 )
+disabled = true
+texture_normal = ExtResource( 25 )
+texture_hover = ExtResource( 26 )
+
+[node name="hojaReporte" type="TextureRect" parent="panel"]
+editor/display_folded = true
+visible = false
+margin_top = 825.0
+margin_right = 1920.0
+margin_bottom = 1348.0
+texture = ExtResource( 27 )
+
+[node name="mensaje" type="Label" parent="panel/hojaReporte"]
+margin_left = 277.727
+margin_top = 44.8865
+margin_right = 1703.73
+margin_bottom = 134.886
+custom_fonts/font = SubResource( 5 )
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+align = 1
+
+[node name="puntuacion" type="Label" parent="panel/hojaReporte"]
+margin_left = 267.818
+margin_top = 135.005
+margin_right = 1719.82
+margin_bottom = 237.005
+custom_fonts/font = SubResource( 6 )
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+align = 1
+
+[node name="ocultar" type="TextureButton" parent="panel/hojaReporte"]
+margin_left = 1756.05
+margin_top = 57.404
+margin_right = 1806.05
+margin_bottom = 107.404
+texture_normal = ExtResource( 28 )
+texture_hover = ExtResource( 29 )
+
+[node name="posiciones" type="TextureRect" parent="."]
+editor/display_folded = true
+visible = false
+margin_left = 525.784
+margin_top = 209.849
+margin_right = 1820.78
+margin_bottom = 1566.85
+rect_scale = Vector2( 0.7, 0.7 )
+texture = ExtResource( 30 )
+
+[node name="muroInvisible" type="TextureRect" parent="posiciones"]
+margin_left = -733.0
+margin_top = -291.0
+margin_right = 2016.0
+margin_bottom = 1242.0
+
+[node name="tablaPosion" type="Sprite" parent="posiciones"]
+editor/display_folded = true
+
+[node name="cerrar" type="TextureButton" parent="posiciones/tablaPosion"]
+margin_left = 986.018
+margin_top = 330.368
+margin_right = 1036.02
+margin_bottom = 380.368
+rect_scale = Vector2( 1.3, 1.3 )
+texture_normal = ExtResource( 28 )
+texture_hover = ExtResource( 29 )
+
+[node name="primerPuesto" type="Label" parent="posiciones/tablaPosion"]
+margin_left = 287.632
+margin_top = 462.171
+margin_right = 1005.63
+margin_bottom = 557.171
+custom_fonts/font = SubResource( 7 )
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+align = 1
+valign = 1
+
+[node name="segundoPuesto" type="Label" parent="posiciones/tablaPosion"]
+margin_left = 303.835
+margin_top = 588.189
+margin_right = 966.835
+margin_bottom = 680.189
+custom_fonts/font = SubResource( 8 )
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+align = 1
+valign = 1
+
+[node name="tercerPuesto" type="Label" parent="posiciones/tablaPosion"]
+margin_left = 321.376
+margin_top = 728.703
+margin_right = 1008.38
+margin_bottom = 835.703
+custom_fonts/font = SubResource( 9 )
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+align = 1
+valign = 1
+
+[node name="nuevaPosicion" type="Sprite" parent="posiciones"]
+editor/display_folded = true
+
+[node name="nuevaPuntuacion" type="Label" parent="posiciones/nuevaPosicion"]
+margin_left = 205.999
+margin_top = 476.842
+margin_right = 1121.0
+margin_bottom = 659.842
+custom_fonts/font = SubResource( 10 )
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+text = "¡ NUEVA PUNTUACION !
+Escribe tu nombre:"
+align = 1
+valign = 1
+
+[node name="guardar" type="TextureButton" parent="posiciones/nuevaPosicion"]
+margin_left = 911.221
+margin_top = 897.738
+margin_right = 1061.22
+margin_bottom = 1047.74
+rect_scale = Vector2( 0.7, 0.7 )
+texture_normal = ExtResource( 31 )
+texture_hover = ExtResource( 32 )
+
+[node name="nombre" type="LineEdit" parent="posiciones/nuevaPosicion"]
+margin_left = 363.215
+margin_top = 748.114
+margin_right = 947.215
+margin_bottom = 842.114
+custom_fonts/font = SubResource( 11 )
+custom_colors/cursor_color = Color( 1, 1, 1, 1 )
+align = 1
+max_length = 10
+
+[node name="puntosConseguidos" type="Sprite" parent="posiciones"]
+editor/display_folded = true
+
+[node name="puntosObtenidos" type="Label" parent="posiciones/puntosConseguidos"]
+margin_left = 272.0
+margin_top = 910.895
+margin_right = 747.0
+margin_bottom = 1009.89
+custom_fonts/font = SubResource( 12 )
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+align = 1
+valign = 1
+
+[node name="tiempoEspera" type="Timer" parent="."]
+one_shot = true
+
+[node name="tiempoEscape" type="Timer" parent="."]
+
+[node name="tiempoJuego" type="Timer" parent="."]
+wait_time = 30.0
+one_shot = true
+
+[node name="retardoInicio" type="Timer" parent="."]
+wait_time = 2.0
+one_shot = true
+
+[node name="sonidoFondo" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 33 )
+volume_db = -5.0
+
+[node name="sonidoRuptura" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 34 )
+
+[node name="campana" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 35 )
+
+[node name="finalFeliz" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 36 )
+volume_db = -5.0
+
+[node name="finalTriste" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 37 )
+volume_db = -5.0
+
+[node name="click" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 38 )
+
+[node name="atrapado" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 39 )
+volume_db = -1.0
+
+[node name="hoverBotonera" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 40 )
+volume_db = -15.0
+
+[node name="tong" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 41 )
+
+[node name="chasquido" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 42 )
+[connection signal="draw" from="." to="." method="_on_juego_draw"]
+[connection signal="mouse_entered" from="botonera/boton1" to="." method="hover" binds= [ 1 ]]
+[connection signal="pressed" from="botonera/boton1" to="." method="contar_punto" binds= [ 1 ]]
+[connection signal="mouse_entered" from="botonera/boton2" to="." method="hover" binds= [ 2 ]]
+[connection signal="pressed" from="botonera/boton2" to="." method="contar_punto" binds= [ 2 ]]
+[connection signal="mouse_entered" from="botonera/boton3" to="." method="hover" binds= [ 3 ]]
+[connection signal="pressed" from="botonera/boton3" to="." method="contar_punto" binds= [ 3 ]]
+[connection signal="mouse_entered" from="botonera/boton4" to="." method="hover" binds= [ 4 ]]
+[connection signal="pressed" from="botonera/boton4" to="." method="contar_punto" binds= [ 4 ]]
+[connection signal="mouse_entered" from="botonera/boton5" to="." method="hover" binds= [ 5 ]]
+[connection signal="pressed" from="botonera/boton5" to="." method="contar_punto" binds= [ 5 ]]
+[connection signal="mouse_entered" from="botonera/boton6" to="." method="hover" binds= [ 6 ]]
+[connection signal="pressed" from="botonera/boton6" to="." method="contar_punto" binds= [ 6 ]]
+[connection signal="mouse_entered" from="botonera/boton7" to="." method="hover" binds= [ 7 ]]
+[connection signal="pressed" from="botonera/boton7" to="." method="contar_punto" binds= [ 7 ]]
+[connection signal="mouse_entered" from="botonera/boton8" to="." method="hover" binds= [ 8 ]]
+[connection signal="pressed" from="botonera/boton8" to="." method="contar_punto" binds= [ 8 ]]
+[connection signal="mouse_entered" from="botonera/boton9" to="." method="hover" binds= [ 9 ]]
+[connection signal="pressed" from="botonera/boton9" to="." method="contar_punto" binds= [ 9 ]]
+[connection signal="mouse_entered" from="botonera/boton10" to="." method="hover" binds= [ 10 ]]
+[connection signal="pressed" from="botonera/boton10" to="." method="contar_punto" binds= [ 10 ]]
+[connection signal="mouse_entered" from="botonera/spriteStop/stop" to="." method="hover_simple"]
+[connection signal="pressed" from="botonera/spriteStop/stop" to="." method="_on_tiempoJuego_timeout"]
+[connection signal="pressed" from="botonera/spriteTabla/verTabla" to="." method="_on_verTabla_pressed"]
+[connection signal="mouse_entered" from="configuracion/normal" to="." method="hover_simple"]
+[connection signal="pressed" from="configuracion/normal" to="." method="configurar_juego" binds= [ 1 ]]
+[connection signal="mouse_entered" from="configuracion/infinito" to="." method="hover_simple"]
+[connection signal="pressed" from="configuracion/infinito" to="." method="configurar_juego" binds= [ 2 ]]
+[connection signal="mouse_entered" from="configuracion/desafio1" to="." method="hover_simple"]
+[connection signal="pressed" from="configuracion/desafio1" to="." method="configurar_juego" binds= [ 3 ]]
+[connection signal="mouse_entered" from="configuracion/desafio2" to="." method="hover_simple"]
+[connection signal="pressed" from="configuracion/desafio2" to="." method="configurar_juego" binds= [ 4 ]]
+[connection signal="mouse_entered" from="configuracion/desafio3" to="." method="hover_simple"]
+[connection signal="pressed" from="configuracion/desafio3" to="." method="configurar_juego" binds= [ 5 ]]
+[connection signal="mouse_entered" from="panel/botonPlay" to="." method="hover_play_salir"]
+[connection signal="pressed" from="panel/botonPlay" to="." method="_on_botonPlay_pressed"]
+[connection signal="mouse_entered" from="panel/botonSalir" to="." method="hover_play_salir"]
+[connection signal="pressed" from="panel/botonSalir" to="." method="_on_botonSalir_pressed"]
+[connection signal="mouse_entered" from="panel/hojaReporte/ocultar" to="." method="hover_simple"]
+[connection signal="pressed" from="panel/hojaReporte/ocultar" to="." method="_on_ocultar_pressed"]
+[connection signal="mouse_entered" from="posiciones/tablaPosion/cerrar" to="." method="hover_simple"]
+[connection signal="pressed" from="posiciones/tablaPosion/cerrar" to="." method="_on_cerrar_pressed"]
+[connection signal="mouse_entered" from="posiciones/nuevaPosicion/guardar" to="." method="hover_simple"]
+[connection signal="pressed" from="posiciones/nuevaPosicion/guardar" to="." method="_on_guardar_pressed"]
+[connection signal="text_entered" from="posiciones/nuevaPosicion/nombre" to="." method="_on_nombre_text_entered"]
+[connection signal="timeout" from="tiempoEspera" to="." method="_on_tiempoEspera_timeout"]
+[connection signal="timeout" from="tiempoEscape" to="." method="_on_tiempoEscape_timeout"]
+[connection signal="timeout" from="tiempoJuego" to="." method="_on_tiempoJuego_timeout"]
+[connection signal="timeout" from="retardoInicio" to="." method="_on_retardoInicio_timeout"]
+[connection signal="finished" from="sonidoRuptura" to="." method="_on_sonidoRuptura_finished"]
+[connection signal="finished" from="campana" to="." method="_on_campana_finished"]
+[connection signal="finished" from="finalFeliz" to="." method="final_musica"]
+[connection signal="finished" from="finalTriste" to="." method="final_musica"]

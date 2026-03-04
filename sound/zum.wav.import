@@ -1,0 +1,21 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/zum.wav-e18ad3c4a527542d5c7cca3c20a42a60.sample"
+
+[deps]
+
+source_file="res://sound/zum.wav"
+dest_files=[ "res://.import/zum.wav-e18ad3c4a527542d5c7cca3c20a42a60.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=true
+edit/normalize=true
+edit/loop=false
+compress/mode=0

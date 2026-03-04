@@ -1,0 +1,21 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/Crash.wav-6f020487ca0ef2d3edb5a5b6c4fb6334.sample"
+
+[deps]
+
+source_file="res://sound/Crash.wav"
+dest_files=[ "res://.import/Crash.wav-6f020487ca0ef2d3edb5a5b6c4fb6334.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=true
+edit/normalize=true
+edit/loop=false
+compress/mode=0

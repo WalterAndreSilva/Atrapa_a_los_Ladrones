@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/musicaFondoJuego.ogg-5525f95b5f5fd3a4d3719a317d48e0fd.oggstr"
+
+[deps]
+
+source_file="res://sound/musicaFondoJuego.ogg"
+dest_files=[ "res://.import/musicaFondoJuego.ogg-5525f95b5f5fd3a4d3719a317d48e0fd.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0
